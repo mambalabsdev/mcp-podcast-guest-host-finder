@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Podcast Guest and Host Finder actor on Apify. Give it a topic, or Apple Podcasts links and RSS feeds. Each run returns one row per show with what you need to pitch it.
 
+![Podcast Guest and Host Finder output sample](docs/screenshots/podcast-guest-host-finder.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
