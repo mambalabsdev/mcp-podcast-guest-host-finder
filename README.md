@@ -21,7 +21,7 @@ An MCP server for the Mamba Labs Podcast Guest and Host Finder actor on Apify. G
 
 ## What it does
 
-Each row carries the host, the owner name and email the show publishes in its own RSS feed, episode count and cadence, an active flag, the share of episodes that name a guest, recent guest names (from podcast:person tags or episode titles), companies named beside guests, and the contact and be a guest pages on the show website. Shows come from the Apple Podcasts catalog for a topic, or from the links you give. A show whose feed cannot be read comes back free with Apple catalog fields only.
+Each row carries the host, the owner name and email the show publishes in its own RSS feed, episode count and cadence, an active flag, the share of episodes that name a guest, recent guest names (from podcast:person tags or episode titles), companies named beside guests, the contact and be a guest pages on the show website, a `guest_fit_score` from 0 to 100 (guest share, recent cadence, a recent guest, and a guest page or contact route), and `days_since_last_guest`. Shows come from the Apple Podcasts catalog for a topic, or from the links you give. A show whose feed cannot be read comes back free with Apple catalog fields only.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
