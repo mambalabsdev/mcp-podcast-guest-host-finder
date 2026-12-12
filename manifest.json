@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "mcp-podcast-guest-host-finder",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "MCP server for Podcast Guest and Host Finder. Find podcasts on a topic with the host, the owner email from the public RSS feed, cadence, recent guests, and the contact and be a guest pages. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs"
